@@ -1,6 +1,6 @@
 cask "opensound" do
   version "0.1.0"
-  sha256 "030a989fad645f16b9e7858230973ae57f58a6647b1db2d93f710ad562ab2d89"
+  sha256 "afb86942205b7ff27dc94684e5b156710f705a718f12ba8e32f48849de56d1cd"
 
   url "https://github.com/akseyh/open-sound/releases/download/v#{version}/OpenSound-#{version}.dmg"
   name "OpenSound"
