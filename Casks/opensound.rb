@@ -1,6 +1,6 @@
 cask "opensound" do
   version "0.1.0"
-  sha256 "8ca7cb81cb63b8f335afd887780520bf660d1e5dc583b2acaceb4d09a9f27e1f"
+  sha256 "030a989fad645f16b9e7858230973ae57f58a6647b1db2d93f710ad562ab2d89"
 
   url "https://github.com/akseyh/open-sound/releases/download/v#{version}/OpenSound-#{version}.dmg"
   name "OpenSound"
@@ -15,6 +15,7 @@ cask "opensound" do
   app "OpenSound.app"
 
   zap trash: [
+    "~/Library/Preferences/io.github.akseyh.opensound.plist",
     "~/Library/Preferences/com.semsyilmaz.opensound.plist",
   ]
 end
